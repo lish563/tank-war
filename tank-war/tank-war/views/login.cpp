@@ -11,6 +11,7 @@ void showLogin()
 	std::cout << "input password:";
 	std::cin >> password;
 	std::cout << "login" << std::endl;
+	std::cout << "1" << std::endl;
 
 }
 
